@@ -17,3 +17,7 @@ implicit-typing = false
 implicit-external = false
 source-form = "free"
 
+[dependencies]
+stdlib = "*"
+blas = "*"
+slicot = { git = "https://github.com/SLICOT/SLICOT-Reference", branch = "main" }
